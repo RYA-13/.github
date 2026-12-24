@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RYA-13/.github/main/profile/assets/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/RYA-13/.github/main/profile/assets/banner-light.svg" alt="RYA-13. Ideas, built and tested." width="100%">
+  <img src="https://raw.githubusercontent.com/RYA-13/.github/main/profile/assets/banner-light.svg" alt="RYA AI LAB. Ideas, built and tested." width="100%">
 </picture>
 
-RYA-13 is a small software lab. We turn ideas into working prototypes, try them out, and keep developing the ones that prove useful.
+RYA AI LAB is a small software lab. We turn ideas into working prototypes, try them out, and keep developing the ones that prove useful.
 
 ## What we're building
 
